@@ -1,0 +1,14 @@
+streamlit
+pandas
+numpy
+scikit-learn
+xgboost
+networkx
+sentence-transformers
+transformers
+torch
+matplotlib
+seaborn
+plotly
+nltk
+python-louvain
