@@ -5,6 +5,7 @@ scikit-learn
 xgboost
 networkx
 sentence-transformers
+torchvision
 matplotlib
 seaborn
 plotly
